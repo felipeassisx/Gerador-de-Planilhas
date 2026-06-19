@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+
+<body>
+
+    <h1>Conversor de Arquivos para Excel</h1>
+
+    <form action="/converter"
+          method="POST"
+          enctype="multipart/form-data">
+
+        <input type="file"
+               name="arquivo"
+               accept=".txt,.docx"
+               required>
+
+        <button type="submit">
+            Converter
+        </button>
+
+    </form>
+<h3>Como formatar seu arquivo</h3>
+
+<ul>
+    <li>Cada linha representa um registro.</li>
+    <li>As colunas devem ser separadas por vírgulas.</li>
+    <li>Suporta arquivos TXT e DOCX.</li>
+</ul>
+
+<pre>
+Nome,Idade,Cidade
+Felipe,18,São João da Boa Vista
+João,25,Campinas
+Maria,30,Poços de Caldas
+</pre>
+</body>
+
+</html>

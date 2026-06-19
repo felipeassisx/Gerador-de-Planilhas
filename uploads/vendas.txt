@@ -1,0 +1,4 @@
+produto,preço,quantidade/mês
+hamburguer,r$18.00,50
+pizza,r$65.90,30
+esfiha,r$5.00,80
